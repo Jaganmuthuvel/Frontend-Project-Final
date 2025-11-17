@@ -1,0 +1,45 @@
+{
+  "data": [
+    {
+      "Fullname": "Jagan",
+      "Email": "jaganusha2828@gamil.com",
+      "PhoneNumber": "8248823792",
+      "State": "Tamil Nadu",
+      "Address": "tamilnadu",
+      "Company": "coherent",
+      "Country": "India",
+      "City": "ettayapuram",
+      "Zip": "628902",
+      "Role": "Engineer",
+      "id": "cbc9"
+    },
+    {
+      "id": "b2ef",
+      "Fullname": "Jagan",
+      "Email": "jaganusha2828@gamil.com",
+      "PhoneNumber": "8248823792",
+      "State": "Tamil Nadu",
+      "Address": "tamilnadu",
+      "Company": "coherent",
+      "Country": "India",
+      "City": "ettayapuram",
+      "Zip": "628902",
+      "Role": "Engineer",
+      "isActive": false
+    },
+    {
+      "id": "c593",
+      "Fullname": "Jagan",
+      "Email": "jaganusha2828@gamil.com",
+      "PhoneNumber": "8248823792",
+      "State": "Tamil Nadu",
+      "Address": "tamilnadu",
+      "Company": "coherent",
+      "Country": "India",
+      "City": "ettayapuram",
+      "Zip": "628902",
+      "Role": "developer",
+      "isActive": false
+    }
+  ]
+}
